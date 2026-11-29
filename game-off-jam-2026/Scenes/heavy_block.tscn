@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://blglqio5pyjrk"]
+
+[ext_resource type="Script" uid="uid://ca1d3b8d1p7m7" path="res://Scripts/heavy_block.gd" id="1_esg3a"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_hp6sh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cikxm"]
+albedo_color = Color(0.80058205, 0, 0.047205657, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hp6sh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_827x2"]
+
+[node name="Heavy_block" type="StaticBody3D" unique_id=1168003533]
+script = ExtResource("1_esg3a")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=536395225]
+mesh = SubResource("BoxMesh_hp6sh")
+surface_material_override/0 = SubResource("StandardMaterial3D_cikxm")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1047391059]
+shape = SubResource("BoxShape3D_hp6sh")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=2101870712]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=922615599]
+shape = SubResource("BoxShape3D_827x2")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

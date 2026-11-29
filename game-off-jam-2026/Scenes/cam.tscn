@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://clj50ao8q8ih7"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_hp6sh"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_827x2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_827x2"]
+emission_enabled = true
+emission = Color(1, 0, 0, 1)
+emission_energy_multiplier = 2.04
+
+[node name="cam" type="Node3D" unique_id=1421140307]
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=1858060286]
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="CSGCombiner3D" unique_id=1713076630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.5135273)
+mesh = SubResource("BoxMesh_hp6sh")
+
+[node name="CSGMesh3D2" type="CSGMesh3D" parent="CSGCombiner3D" unique_id=1707568425]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, -0.12480348)
+mesh = SubResource("BoxMesh_hp6sh")
+
+[node name="CSGMesh3D4" type="CSGMesh3D" parent="CSGCombiner3D" unique_id=68205290]
+transform = Transform3D(0.5, 0, 0, 0, 0.46787542, -0.17633088, 0, 0.17633088, 0.46787542, 0, 0.46320912, 0.6180892)
+mesh = SubResource("BoxMesh_hp6sh")
+
+[node name="CSGMesh3D5" type="CSGMesh3D" parent="CSGCombiner3D" unique_id=260418557]
+transform = Transform3D(0.5, 0, 0, 0, -0.11015414, -0.33209756, 0, 0.32463005, -0.11268802, 0, 0.42580715, 0.75845855)
+mesh = SubResource("CylinderMesh_827x2")
+
+[node name="CSGMesh3D6" type="CSGMesh3D" parent="CSGCombiner3D" unique_id=522863208]
+transform = Transform3D(0.39553723, 0, 0, 0, -0.1377228, -0.22694632, 0, 0.3398936, -0.09195725, 0, 0.23098812, 1.292978)
+operation = 2
+mesh = SubResource("CylinderMesh_827x2")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="CSGCombiner3D/CSGMesh3D6" unique_id=1675163404]
+transform = Transform3D(2.528207, 0, 0, 0, -0.23744822, -2.7163994, 0, 4.068305, -0.3556217, 0, -1.4321787, -0.07356858)
+light_color = Color(1, 0, 0, 1)
+
+[node name="CSGMesh3D7" type="CSGMesh3D" parent="CSGCombiner3D" unique_id=225686507]
+transform = Transform3D(0.31317973, 0, 0, 0, -0.04809148, -0.13525212, 0, 0.11868757, -0.054803327, 0, 0.38888142, 0.9300966)
+mesh = SubResource("CylinderMesh_827x2")
+material = SubResource("StandardMaterial3D_827x2")
+
+[node name="CSGMesh3D3" type="CSGMesh3D" parent="CSGCombiner3D" unique_id=1822231133]
+transform = Transform3D(0.1, 0, 0, 0, 0.09957929, 0.5155205, 0, -0.08944225, 0.5739478, 0, 0.16399327, 0.2824484)
+mesh = SubResource("BoxMesh_hp6sh")
