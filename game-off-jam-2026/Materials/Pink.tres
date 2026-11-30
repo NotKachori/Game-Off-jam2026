@@ -1,5 +1,7 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://bi1h4xe7msjwi"]
 
+[ext_resource type="Texture2D" uid="uid://c7ni6gvh7xg8g" path="res://assets/models/backrooms_0.jpg" id="1_mkiob"]
+
 [resource]
-albedo_color = Color(1, 0.717647, 0.752941, 1)
+albedo_texture = ExtResource("1_mkiob")
 metallic_specular = 0.0

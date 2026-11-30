@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bxrx3uedglduo" path="res://Scenes/mainmenu/mainmenu.gd" id="1_552u2"]
 [ext_resource type="Script" uid="uid://ddg8kgu5np3an" path="res://Scenes/mainmenu/title.gd" id="2_dkbu7"]
 [ext_resource type="AudioStream" uid="uid://dbwegt380chqn" path="res://150382__orginaljun__soft-sound-plastic-button-click.mp3" id="3_ktvea"]
+[ext_resource type="AudioStream" uid="uid://bhu5p30c8gvay" path="res://GameOff26Menu.mp3" id="4_58l34"]
 [ext_resource type="Texture2D" uid="uid://c68xo48prf1mo" path="res://assets/models/halloween_23.png" id="4_ktvea"]
 
 [sub_resource type="Theme" id="Theme_menu"]
@@ -193,19 +194,13 @@ text = "s"
 layout_mode = 2
 theme_override_constants/line_spacing = 8
 text = "WASD — Move
-
 Q / E — Lean
-
 SHIFT — Run
-
 CTRL — Crouch
-
 SPACE — Jump
 
 1–6 — Switch Properties
-
 TAB — Inventory
-
 ESC — Pause /  Help"
 
 [node name="Back" type="Button" parent="CenterContainer/ControlsPanel" unique_id=1633200299]
@@ -216,6 +211,10 @@ text = "Back"
 
 [node name="Click" type="AudioStreamPlayer" parent="." unique_id=595820829]
 stream = ExtResource("3_ktvea")
+
+[node name="Click2" type="AudioStreamPlayer" parent="." unique_id=1157973433]
+stream = ExtResource("4_58l34")
+autoplay = true
 
 [node name="background" type="TextureRect" parent="." unique_id=760765232]
 z_index = -3

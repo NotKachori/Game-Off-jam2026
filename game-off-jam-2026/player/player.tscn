@@ -7,7 +7,6 @@
 [ext_resource type="Texture2D" uid="uid://bgj2lgeergj4y" path="res://assets/reticles/tile_0156.png" id="4_g6k8r"]
 [ext_resource type="Texture2D" uid="uid://byr22t5vpx7n7" path="res://assets/reticles/use_reticle.png" id="5_2ieo8"]
 [ext_resource type="Shader" uid="uid://bygn8p8ivfrb5" path="res://shaders/note_fade.gdshader" id="5_boad6"]
-[ext_resource type="PackedScene" uid="uid://c0bcshd6w44pb" path="res://player/sanity_controller.tscn" id="6_g6k8r"]
 [ext_resource type="AudioStream" uid="uid://balac254rkql0" path="res://assets/sound_effects/footstep05.ogg" id="8_hg6s5"]
 [ext_resource type="PackedScene" uid="uid://tascqdeiqxem" path="res://player/inventory_controller.tscn" id="9_2ieo8"]
 [ext_resource type="Script" uid="uid://cichbvvk5xcd6" path="res://Scripts/property/property_manager.gd" id="12_ebec5"]
@@ -96,7 +95,7 @@ stretch = true
 [node name="SubViewport" type="SubViewport" parent="Head/SubViewportContainer" unique_id=1381366049]
 transparent_bg = true
 handle_input_locally = false
-size = Vector2i(1152, 648)
+size = Vector2i(640, 480)
 render_target_update_mode = 4
 
 [node name="NoteCamera" type="Camera3D" parent="Head/SubViewportContainer/SubViewport" unique_id=2000631694]
@@ -281,9 +280,6 @@ vertical_alignment = 1
 unique_name_in_owner = true
 
 [node name="InventoryController" parent="." unique_id=845190897 instance=ExtResource("9_2ieo8")]
-unique_name_in_owner = true
-
-[node name="SanityController" parent="." unique_id=1694897664 instance=ExtResource("6_g6k8r")]
 unique_name_in_owner = true
 
 [node name="Audio" type="Node3D" parent="." unique_id=1305697393]

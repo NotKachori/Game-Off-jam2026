@@ -20,8 +20,11 @@ settings/addon_root_folder="res://addons/debug_draw_3d"
 
 [display]
 
-window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
+window/size/viewport_width=640
+window/size/viewport_height=480
+window/size/mode=3
+window/stretch/mode="viewport"
+window/stretch/aspect="keep_height"
 
 [global_group]
 
@@ -135,6 +138,9 @@ primary={
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+shading/overrides/force_vertex_shading=true
+anti_aliasing/quality/msaa_3d=1
