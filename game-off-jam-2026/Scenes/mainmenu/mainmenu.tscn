@@ -49,46 +49,137 @@ script = ExtResource("2_dkbu7")
 
 [node name="R" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=695498144]
 layout_mode = 0
-offset_right = 48.0
-offset_bottom = 48.0
-theme_override_font_sizes/font_size = 48
-text = "R"
+offset_left = -120.0
+offset_top = 1.0
+offset_right = -72.0
+offset_bottom = 68.0
+theme_override_font_sizes/font_size = 40
+text = "M"
 
 [node name="R2" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=721313676]
 layout_mode = 0
-offset_left = 49.0
-offset_top = 4.0
-offset_right = 97.0
-offset_bottom = 71.0
-theme_override_font_sizes/font_size = 48
-text = "R"
+offset_left = -75.0
+offset_right = -27.0
+offset_bottom = 67.0
+theme_override_font_sizes/font_size = 40
+text = "E"
 
 [node name="R3" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=964870776]
 layout_mode = 0
-offset_left = 100.0
-offset_top = 4.0
-offset_right = 148.0
-offset_bottom = 71.0
-theme_override_font_sizes/font_size = 48
-text = "R"
+offset_left = -40.0
+offset_top = 3.0
+offset_right = 8.0
+offset_bottom = 70.0
+theme_override_font_sizes/font_size = 40
+text = "T"
 
 [node name="R4" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=1636757098]
 layout_mode = 0
-offset_left = 155.0
+offset_left = -7.0
 offset_top = 2.0
-offset_right = 203.0
+offset_right = 41.0
 offset_bottom = 69.0
-theme_override_font_sizes/font_size = 48
-text = "R"
+theme_override_font_sizes/font_size = 40
+text = "A"
 
 [node name="R5" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=1594862603]
 layout_mode = 0
-offset_left = 221.0
-offset_top = 6.0
-offset_right = 269.0
-offset_bottom = 73.0
-theme_override_font_sizes/font_size = 48
+offset_left = 35.0
+offset_top = -1.0
+offset_right = 83.0
+offset_bottom = 66.0
+theme_override_font_sizes/font_size = 40
+text = "M"
+
+[node name="R6" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=30062868]
+layout_mode = 0
+offset_left = 83.0
+offset_top = 5.0
+offset_right = 131.0
+offset_bottom = 72.0
+theme_override_font_sizes/font_size = 40
+text = "O"
+
+[node name="R7" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=1854265135]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 5.0
+offset_right = 174.0
+offset_bottom = 72.0
+theme_override_font_sizes/font_size = 40
 text = "R"
+
+[node name="R8" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=1019826457]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 7.0
+offset_right = 213.0
+offset_bottom = 74.0
+theme_override_font_sizes/font_size = 40
+text = "P"
+
+[node name="R9" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=2065986740]
+layout_mode = 0
+offset_left = 201.0
+offset_top = 8.0
+offset_right = 249.0
+offset_bottom = 75.0
+theme_override_font_sizes/font_size = 40
+text = "H"
+
+[node name="R10" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=1135230930]
+layout_mode = 0
+offset_left = 242.0
+offset_top = 8.0
+offset_right = 290.0
+offset_bottom = 75.0
+theme_override_font_sizes/font_size = 40
+text = "O"
+
+[node name="R11" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=652496548]
+layout_mode = 0
+offset_left = 287.0
+offset_top = 7.0
+offset_right = 335.0
+offset_bottom = 74.0
+theme_override_font_sizes/font_size = 40
+text = "S"
+
+[node name="R12" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=1655184454]
+layout_mode = 0
+offset_left = 321.0
+offset_top = 6.0
+offset_right = 369.0
+offset_bottom = 73.0
+theme_override_font_sizes/font_size = 40
+text = "I"
+
+[node name="R13" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=1576108986]
+layout_mode = 0
+offset_left = 349.0
+offset_top = 3.0
+offset_right = 397.0
+offset_bottom = 70.0
+theme_override_font_sizes/font_size = 40
+text = "S"
+
+[node name="R14" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=1951335136]
+layout_mode = 0
+offset_left = 408.0
+offset_top = 6.0
+offset_right = 456.0
+offset_bottom = 73.0
+theme_override_font_sizes/font_size = 40
+text = "0"
+
+[node name="R15" type="Label" parent="CenterContainer/VBoxContainer/Title" unique_id=1836012384]
+layout_mode = 0
+offset_left = 439.0
+offset_top = 4.0
+offset_right = 487.0
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 40
+text = "8"
 
 [node name="Spacer" type="Control" parent="CenterContainer/VBoxContainer" unique_id=1137882830]
 custom_minimum_size = Vector2(0, 24)

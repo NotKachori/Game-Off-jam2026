@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b2540gh61pfmc"]
 
 [ext_resource type="Texture2D" uid="uid://c76itnrpihujd" path="res://assets/hallway_game_ready_0.png" id="1_k5iew"]
+[ext_resource type="Script" uid="uid://drwf0103yfojd" path="res://Scenes/map_1.gd" id="1_sdr6p"]
 [ext_resource type="Material" uid="uid://b0358ctj7ymcj" path="res://Materials/Glow.tres" id="2_lmd5f"]
 [ext_resource type="Texture2D" uid="uid://dbfxnabiwfea7" path="res://assets/models/metro_2.jpg" id="2_oy0rv"]
 [ext_resource type="Texture2D" uid="uid://dkuwrefb234gu" path="res://assets/models/metro_4.jpg" id="3_4wjke"]
@@ -17,6 +18,7 @@
 [ext_resource type="Texture2D" uid="uid://c3of6buf8k03m" path="res://assets/models/halloween_21.jpg" id="8_rihwo"]
 [ext_resource type="PackedScene" uid="uid://blglqio5pyjrk" path="res://Scenes/heavy_block.tscn" id="9_pawq8"]
 [ext_resource type="PackedScene" uid="uid://ccfglh7ctads5" path="res://Short_Ranged/Short-R.tscn" id="17_4wjke"]
+[ext_resource type="Script" uid="uid://dlvjesk5x175u" path="res://Scenes/music_stop.gd" id="19_qlgcw"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_apttf"]
 
@@ -165,7 +167,11 @@ uv1_triplanar = true
 [sub_resource type="BoxShape3D" id="BoxShape3D_encw8"]
 size = Vector3(1.6, 2.6, 0.1)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_hp6sh"]
+size = Vector3(7.7309723, 4.6124268, 1)
+
 [node name="Map_" type="Node3D" unique_id=976669630]
+script = ExtResource("1_sdr6p")
 
 [node name="Player" parent="." unique_id=1431506852 groups=["Player"] instance=ExtResource("7_7uytb")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.72356, 1.1985848, 44.671066)
@@ -1015,6 +1021,46 @@ material = ExtResource("5_qlgcw")
 transform = Transform3D(1, 0, 0, 0, 0.42037362, 0, 0, 0, 1, -49.640488, 19.804775, 0)
 mesh = SubResource("BoxMesh_vyhfh")
 material = ExtResource("5_qlgcw")
+
+[node name="Label3D" type="Label3D" parent="NavigationRegion3D/Body/Wall2" unique_id=263509091]
+transform = Transform3D(-4.3711342e-08, 0, 0.9999991, 0, 2.4898753, 0, -0.9999991, 0, -4.3711342e-08, 0.5766678, -38.956436, 32.23537)
+text = "THE END"
+font_size = 80
+
+[node name="Label3D2" type="Label3D" parent="NavigationRegion3D/Body/Wall2" unique_id=1406600068]
+transform = Transform3D(-4.3711328e-08, 0, 0.99999887, 0, 2.1078496, 0, -0.99999887, 0, -4.3711328e-08, 0.5766678, -41.66331, 32.188454)
+text = "Thank you for playing."
+font_size = 80
+
+[node name="Label3D3" type="Label3D" parent="NavigationRegion3D/Body/Wall2" unique_id=1318512763]
+transform = Transform3D(0.99999845, 0, 0, 0, 1.5172278, 0, 0, 0, 0.99999845, 3.2434196, -39.455273, 29.21352)
+text = "Credits :"
+font_size = 100
+
+[node name="Label3D4" type="Label3D" parent="NavigationRegion3D/Body/Wall2" unique_id=486804555]
+transform = Transform3D(0.9999983, 0, 0, 0, 1.4981402, 0, 0, 0, 0.9999983, 6.265167, -41.376144, 29.213514)
+text = "MUSIC BY:"
+font_size = 50
+
+[node name="Label3D6" type="Label3D" parent="NavigationRegion3D/Body/Wall2" unique_id=1669507263]
+transform = Transform3D(0.99999815, 0, 0, 0, 1.4636619, 0, 0, 0, 0.99999815, 3.5021439, -41.376144, 29.21351)
+text = "DEVELOPED BY :"
+font_size = 50
+
+[node name="Label3D5" type="Label3D" parent="NavigationRegion3D/Body/Wall2" unique_id=372293505]
+transform = Transform3D(0.9999979, 0, 0, 0, 1.5280766, 0, 0, 0, 0.9999979, 6.6167526, -42.4815, 29.213503)
+text = "-OogaBoo"
+font_size = 50
+
+[node name="Label3D8" type="Label3D" parent="NavigationRegion3D/Body/Wall2" unique_id=1594979913]
+transform = Transform3D(0.99999774, 0, 0, 0, 1.5280766, 0, 0, 0, 0.99999774, 3.9973106, -43.268272, 29.213497)
+text = "-OogaBoo"
+font_size = 50
+
+[node name="Label3D7" type="Label3D" parent="NavigationRegion3D/Body/Wall2" unique_id=489732876]
+transform = Transform3D(0.9999979, 0, 0, 0, 1.8689344, 0, 0, 0, 0.9999979, 3.9474335, -42.4815, 29.213503)
+text = "-Kachori"
+font_size = 50
 
 [node name="Wall3" type="CSGMesh3D" parent="NavigationRegion3D/Body" unique_id=998887209]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 0.42037362, 0, -1, 0, -4.371139e-08, 0.343956, 20.431183, -49.65724)
@@ -2823,6 +2869,14 @@ maximum_rotation = -150.0
 
 [node name="Enemy(SR)" parent="." unique_id=1434957411 instance=ExtResource("17_4wjke")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.504784, 1.6797199, 15.586679)
+
+[node name="Area3D" type="Area3D" parent="." unique_id=442210509]
+transform = Transform3D(0.045916338, 0, 0.9989453, 0, 1, 0, -0.9989453, 0, 0.045916338, 26.609913, 0.824151, 32.73208)
+script = ExtResource("19_qlgcw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=390376552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0708351, 0, 0)
+shape = SubResource("BoxShape3D_hp6sh")
 
 [editable path="Key"]
 [editable path="NavigationRegion3D/Body/Cell11/Door4/Door2"]

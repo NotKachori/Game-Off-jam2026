@@ -7,6 +7,8 @@ extends CharacterBody3D
 # PLAYER
 var player: Node3D
 
+var music_disabled = false
+
 # SETTINGS
 @export var AttackReach: float = 1.5
 @export var ChaseDistance: float = 10.0
@@ -125,3 +127,8 @@ func move_towards_target(speed: float) -> void:
 
 	velocity.x = direction.x * speed
 	velocity.z = direction.z * speed
+
+func stop_music():
+	music_disabled = true
+	calm_music.stop()
+	chase_music.stop()

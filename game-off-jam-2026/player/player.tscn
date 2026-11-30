@@ -297,3 +297,13 @@ unit_size = 3.0
 [node name="PropertyManager" type="Node" parent="." unique_id=558697348]
 script = ExtResource("12_ebec5")
 metadata/_custom_type_script = "uid://cichbvvk5xcd6"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1838898604]
+
+[node name="PropertyLabel" type="Label" parent="CanvasLayer" unique_id=1847856827]
+offset_left = 11.0
+offset_top = 20.0
+offset_right = 51.0
+offset_bottom = 43.0
+theme_override_font_sizes/font_size = 20
+text = "text"

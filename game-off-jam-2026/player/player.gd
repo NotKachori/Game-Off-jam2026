@@ -1,6 +1,7 @@
 extends CharacterBody3D
 
 const PropertyManagerScript = preload("res://Scripts/property/property_manager.gd")
+@onready var property_label: Label = $CanvasLayer/PropertyLabel
 
 # MOVEMENT
 const WALK_SPEED = 5.0
@@ -122,6 +123,7 @@ var last_bob_direction: int = 0
 
 func _ready():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+	update_property_ui(property_manager.get_current_property())
 
 	# Duplicate shapes so we don't modify shared resources.
 	standing_capsule = standing_collision.shape.duplicate()
@@ -505,6 +507,7 @@ func play_footsteps(input_dir: Vector2) -> void:
 
 # PROPERTY SIZE CHANGE
 func _on_property_changed(new_property):
+	update_property_ui(new_property)
 	var new_size = NORMAL_SIZE
 
 	match new_property:
@@ -529,3 +532,29 @@ func _on_property_changed(new_property):
 	crouching_collision.position = crouching_original_position * new_size
 
 	print("Player size: ", new_size)
+
+func update_property_ui(new_property):
+
+	var property_name = ""
+
+	match new_property:
+
+		PropertyManagerScript.Property.NORMAL:
+			property_name = "NORMAL"
+
+		PropertyManagerScript.Property.LIGHTWEIGHT:
+			property_name = "LIGHTWEIGHT"
+
+		PropertyManagerScript.Property.HEAVY:
+			property_name = "HEAVY"
+
+		PropertyManagerScript.Property.SLIPPERY:
+			property_name = "SLIPPERY"
+
+		PropertyManagerScript.Property.BOUNCY:
+			property_name = "BOUNCY"
+
+		PropertyManagerScript.Property.STICKY:
+			property_name = "STICKY"
+
+	property_label.text = "PROPERTY: " + property_name

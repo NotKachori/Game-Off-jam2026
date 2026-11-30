@@ -2,6 +2,7 @@ extends CharacterBody3D
 
 const PropertyManagerScript = preload("res://Scripts/property/property_manager.gd")
 
+@onready var property_label: Label = $CanvasLayer/PropertyLabel
 # MOVEMENT
 const WALK_SPEED = 5.0
 const SPRINT_SPEED = 8.0
@@ -88,6 +89,13 @@ var lean_amount = 0.0
 
 func _ready():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+	property_label.text = "PROPERTY: NORMAL"
+	property_label.text = "HELLO WORLD"
+	property_label.visible = true
+	property_label.add_theme_font_size_override("font_size", 32)
+	property_label.add_theme_color_override("font_color", Color.WHITE)
+
+	print(property_label.text)
 		# Duplicate shapes so we don't modify shared resources
 	standing_capsule = standing_collision.shape.duplicate()
 	crouching_capsule = crouching_collision.shape.duplicate()
@@ -309,6 +317,9 @@ func handle_leaning(delta):
 	camera.rotation.z = lean_amount
 	
 func _on_property_changed(new_property):
+	
+	update_property_ui(new_property)
+	print("PROPERTY CHANGED: ", new_property)
 	var new_size = NORMAL_SIZE
 
 	match new_property:
@@ -333,3 +344,29 @@ func _on_property_changed(new_property):
 	crouching_collision.position = crouching_original_position * new_size
 
 	print("Player size: ", new_size)
+
+func update_property_ui(new_property):
+
+	var property_name = ""
+
+	match new_property:
+
+		PropertyManagerScript.Property.NORMAL:
+			property_name = "NORMAL"
+
+		PropertyManagerScript.Property.LIGHTWEIGHT:
+			property_name = "LIGHTWEIGHT"
+
+		PropertyManagerScript.Property.HEAVY:
+			property_name = "HEAVY"
+
+		PropertyManagerScript.Property.SLIPPERY:
+			property_name = "SLIPPERY"
+
+		PropertyManagerScript.Property.BOUNCY:
+			property_name = "BOUNCY"
+
+		PropertyManagerScript.Property.STICKY:
+			property_name = "STICKY"
+
+	property_label.text = "PROPERTY: " + property_name
