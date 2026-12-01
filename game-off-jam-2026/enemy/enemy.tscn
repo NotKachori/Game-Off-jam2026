@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://cac1cel2o5gmi"]
+[gd_scene format=3 uid="uid://cac1cel2o5gmi"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_scxef"]
 
@@ -7,11 +7,11 @@ albedo_color = Color(1, 0, 0, 1)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_2mvqj"]
 
-[node name="Enemy" type="StaticBody3D" groups=["enemy"]]
+[node name="Enemy" type="StaticBody3D" unique_id=1314297859 groups=["enemy"]]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=960060199]
 mesh = SubResource("CapsuleMesh_scxef")
 surface_material_override/0 = SubResource("StandardMaterial3D_scxef")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2094248681]
 shape = SubResource("CapsuleShape3D_2mvqj")

@@ -867,7 +867,7 @@ font_size = 40
 
 [node name="Label3D5" type="Label3D" parent="NavigationRegion3D/Body/ExamineRoom/wall33" unique_id=876157585]
 transform = Transform3D(-4.284084e-08, 0, 1, 0, 1.0000002, 0, -1, 0, -3.5390258e-08, 0.4880829, -0.21565294, 1.9509125)
-text = "Please exit your cell, turn left,"
+text = "Please exit your cell, turn right,"
 font_size = 40
 
 [node name="Label3D6" type="Label3D" parent="NavigationRegion3D/Body/ExamineRoom/wall33" unique_id=40060701]

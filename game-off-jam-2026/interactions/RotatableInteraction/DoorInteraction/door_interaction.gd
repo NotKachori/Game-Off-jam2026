@@ -49,6 +49,9 @@ var shut_snap_range: float = 0.05
 ## True if the door was locked on the previous frame, false otherwise
 var was_just_unlocked: bool = false
 
+## HOW MUCH THE DOOR RESISTS MOUSE DRAGS
+var resist = 0.008
+
 ## Runs once, after the node and all its children have entered the scene tree and are ready
 func _ready() -> void:
 	super()
@@ -95,7 +98,7 @@ func aux_interact() -> void:
 ## Runs once, when the player LAST interacts with an object
 func post_interact() -> void:
 	super()
-	
+
 func _process(delta: float) -> void:
 	if was_just_unlocked:
 		angular_velocity = 0.0
@@ -153,7 +156,7 @@ func _input(event: InputEvent) -> void:
 		if event is InputEventMouseMotion:
 			input_active = true
 			allow_movement_sound = true
-			var delta: float = -event.relative.y * 0.001
+			var delta: float = -event.relative.y * resist
 			if not is_front:
 				delta = -delta
 			if flip_pivot:
