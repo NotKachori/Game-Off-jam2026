@@ -12,8 +12,9 @@ var music_disabled = false
 # SETTINGS
 @export var AttackReach: float = 1.5
 @export var ChaseDistance: float = 10.0
+@export var StopDistance: float = 20
 @export var WalkSpeed: float = 3.0
-@export var RunSpeed: float = 7.5
+@export var RunSpeed: float = 7
 @export var WanderRadius: float = 8.0
 
 @export_file("res://Scenes/mainmenu/mainmenu.tscn") var GameOverScene: String
@@ -61,7 +62,7 @@ func _physics_process(delta: float) -> void:
 			current_state = EnemyState.CHASE
 			calm_music.stop()
 			chase_music.play()
-	else:
+	if distance >= StopDistance and current_state == EnemyState.CHASE:
 		if current_state != EnemyState.WANDER:
 			current_state = EnemyState.WANDER
 			chase_music.stop()
